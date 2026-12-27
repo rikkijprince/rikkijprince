@@ -2,32 +2,32 @@
 title: "The Secrets We Keep"
 author: "Rikki J. Prince"
 language: "English"
-category: "Psychological Thriller"
+category: "Psychological Thriller / Conspiracy Thriller"
 ---
 
 # The Secrets We Keep
 
-**Some houses keep their secrets. This one keeps you.**
+**The house remembers. The mirrors reveal. And the truth is more dangerous than the secrets.**
 
-How much of human behaviour can be predicted — and what happens when someone decides to act on that prediction?
+Anne Rossier arrives at The Myrtles Plantation in Louisiana to oversee its interior redesign and make a new life for herself, far from a past she has tried to escape. The house has a reputation for strange reflections and darker histories. But Anne soon discovers that its secrets are connected to people who are very much alive — and to events she cannot afford to remember.
 
-Anne Rossier and Ethan Blackthorn find themselves drawn into a world of concealed histories, powerful interests and an organisation known as the Circle. At its centre lies an ambitious system designed to anticipate violence before it happens.
+Her employer, Ethan Blackthorn, is hiding more than he admits. His missing wife, Fouzia, has left behind traces of a powerful technology known as the Spectral System. As Anne investigates the house and the strange data hidden within it, she is drawn into the reach of the Circle, an organisation whose influence extends far beyond the plantation.
 
-The promise is seductive: if danger can be predicted, perhaps it can be prevented. But prediction is never neutral. Who decides which risks justify intervention? What happens to personal freedom when suspicion becomes a form of evidence? And what truths must be hidden to keep such a system operating?
+The deeper Anne goes, the more the mystery turns back on her. Her own past, her connection to the Circle and the purpose of Fouzia's Mirror subroutine force her to confront a question more difficult than who can be trusted: what responsibility does she bear for the things she has done — and for the power she now has the chance to use?
 
-As the Circle's purpose becomes clearer, the characters must confront the moral cost of turning human lives into probabilities.
+Moving from the unsettling atmosphere of The Myrtles into a wider conspiracy, *The Secrets We Keep* combines psychological suspense, technological intrigue and moral conflict.
 
-## A thriller about prediction, power and responsibility
+## A thriller about guilt, loyalty and the price of truth
 
-*The Secrets We Keep* combines psychological suspense with questions about surveillance, social control, moral judgement and the limits of certainty.
+For readers who enjoy haunted-house atmosphere, conspiracies, hidden identities, dangerous technology and characters whose pasts refuse to stay buried.
 
 ## About the author
 
-**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the structures through which human beings make sense of the world.
+**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the ways human beings make sense of reality.
 
 ## Publication details
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Retailer:** [Add purchase link]
+- **Purchase:** [Add retailer link]
 - **Formats and edition details:** [Confirm]
