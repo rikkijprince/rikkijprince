@@ -1,35 +1,34 @@
 ---
-title: "STARLIGHT AURORA: Surfing the Edge of Reality"
+title: "The Edge of Reality"
+subtitle: "Two Epic Voyages Bordering the Impossible"
 author: "Rikki J. Prince"
 language: "English"
 category: "Science Fiction"
 ---
 
-# STARLIGHT AURORA: Surfing the Edge of Reality
+# The Edge of Reality
 
-**Two epic voyages bordering the impossible.**
+**Two epic voyages. Five black holes. A universe that refuses to fit inside our assumptions.**
 
-How far can humanity travel before the universe becomes something it can no longer understand?
+In the twenty-sixth century, six cosmonauts and an anxious android navigator are sent on a mission unlike any before it: to gather data from the edges of five black holes scattered across 125,000 light-years of the galaxy. Their task is to test a theory about the shape of the universe — not from the safety of a laboratory, but through direct observation, at a cost that may prove immeasurable.
 
-Beyond the familiar boundaries of the Solar System, six cosmonauts and an android navigator embark on a journey that will test the limits of science, memory and human identity. Their voyage stretches across decades, where the effects of relativity reshape not only their understanding of distance and time, but also what it means to remain human.
+The mission is only the beginning.
 
-Told across two connected parts — *The Universe in Extremis* and *The Universe Extra Machina* — this science-fiction novel explores a universe in which knowledge is always incomplete and reality may be stranger than the theories built to explain it.
+Told in two parts by two different narrators, *The Edge of Reality* follows the consequences of that extraordinary journey across time, distance and generations. In *The Universe in Extremis*, the ship's navigator recounts events while openly questioning the reliability of his own damaged memory. In *The Universe Extra Machina*, one of the original scientists looks back from an extraordinarily long life, bringing a very different kind of uncertainty to the story.
 
-At the heart of the journey is a question: when the familiar certainties of human experience fall away, what remains of the people who set out?
+Rooted in relativity and speculative interpretations of higher-dimensional physics, the novel takes scientific ideas seriously while asking questions that reach beyond the equations: What can observation really tell us? How much of reality lies beyond our instruments? And what does a discovery mean when its consequences outlive the discoverers?
 
-## A journey through the limits of reality
+## One story, two perspectives
 
-For readers drawn to intellectually ambitious science fiction, cosmic scale, speculative physics and questions about consciousness and existence.
+For readers who enjoy science-informed speculative fiction, black holes, cosmology, relativity and philosophical questions about knowledge, memory and the long-term future of humanity.
 
 ## About the author
 
-**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the structures through which human beings make sense of the world.
+**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the ways human beings make sense of reality.
 
 ## Publication details
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Retailer:** [Add purchase link]
+- **Purchase:** [Add retailer link]
 - **Formats and edition details:** [Confirm]
-
-*The Edge of Reality* is the publication-page identifier retained for this title.
