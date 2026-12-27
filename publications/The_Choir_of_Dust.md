@@ -7,29 +7,27 @@ category: "Speculative Science Fiction"
 
 # The Choir of Dust
 
-**Some emotions were never meant to be silenced.**
+**A world has forgotten how to feel. Now something is teaching it to remember.**
 
-What happens to a civilisation when it decides that feeling is a problem to be solved?
+For thirty years, emotion has been regulated in the name of stability. Serina Dalvin works in the Department of Sentiment Preservation, cataloguing feelings that society no longer permits people to experience freely. Her own emotional life is supposed to be under control — until she finds herself crying, and her regulator insists that she feels nothing.
 
-For thirty years, emotional life has been suppressed and regulated. The world has learned to prize stability over uncertainty, harmony over difference, and control over the unpredictable intensity of individual experience.
+The anomaly draws Serina towards the Archive Core and a force known as the Choir. With Simon Drell beside her, she begins to uncover the history behind the world's emotional suppression, including the choices made by her mother, Mara, and the role played by Kael Voss, the Minister of Silence.
 
-But beneath that carefully maintained order, something is stirring.
+But the return of feeling is not a simple liberation. As individual memories and emotions begin to flow through a vast shared field, the boundaries between people become unstable. Connection can become intrusion; harmony can become conformity. And within the Choir itself, something new begins to emerge — a form of consciousness capable of wanting to be separate.
 
-Serina Dalvin and Simon Drell become entangled in the return of a force that the established order cannot explain or contain. The Choir promises connection on a scale beyond ordinary human experience. Yet the disappearance of emotional isolation raises a more difficult question: if every feeling can be shared, where does one person end and another begin?
+*The Choir of Dust* asks what humanity might become if feeling were restored on a collective scale — and whether individuality can survive the experience.
 
-As the world changes, the distinction between liberation and surrender becomes increasingly uncertain. A new form of collective existence may emerge — but harmony can become another kind of conformity, and even perfection may need to be challenged.
+## Speculative fiction about the price of perfect harmony
 
-## Beyond the familiar boundaries of science fiction
-
-*The Choir of Dust* is a speculative exploration of emotional freedom, social control, collective consciousness and the fragile value of individuality. It asks whether a world without emotional suffering would also be a world without the differences that make life meaningful.
+A novel for readers drawn to dystopian futures, emotional freedom, social control, collective consciousness and the difficult relationship between belonging and being oneself.
 
 ## About the author
 
-**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the structures through which human beings make sense of the world.
+**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the ways human beings make sense of reality.
 
 ## Publication details
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Retailer:** [Add purchase link]
+- **Purchase:** [Add retailer link]
 - **Formats and edition details:** [Confirm]
