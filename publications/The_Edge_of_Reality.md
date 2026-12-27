@@ -30,5 +30,5 @@ For readers who enjoy science-informed speculative fiction, black holes, cosmolo
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Purchase:** [Add retailer link]
+- **Purchase:** [Amazon.com](https://www.amazon.com/dp/B0HNW6YBT8?tag=rjpamazon-21)
 - **Formats and edition details:** [Confirm]
