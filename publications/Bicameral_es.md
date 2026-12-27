@@ -1,35 +1,34 @@
 ---
 title: "Bicameral"
+subtitle: "Una novela sobre el lenguaje, la conciencia y los orígenes de la mente humana"
 author: "Rikki J. Prince"
 language: "Español"
-category: "Thriller psicológico y filosófico"
+category: "Thriller filosófico"
 ---
 
 # Bicameral
 
-**Dos mentes. Una voz. Una verdad enterrada antes del lenguaje.**
+**Confías en tu voz interior. Pero ¿cuánto sabes realmente sobre su origen?**
 
-¿Y si el origen de la conciencia no fuera exactamente lo que siempre hemos supuesto?
+Nur Deniz es una investigadora interesada en los mecanismos que nos permiten reconocer como propios los pensamientos que experimentamos como una voz interior. Nuevos hallazgos sobre la capacidad del cerebro para identificar su propio lenguaje interno la conducen hacia una pregunta inquietante: ¿hasta qué punto es estable la frontera entre el yo y la voz que parece hablar dentro de nosotros?
 
-Cuando la doctora Nur Deniz se ve implicada en una investigación relacionada con una antigua cámara de Malta, las fronteras entre arqueología, neurociencia y memoria personal empiezan a desdibujarse. Las singulares propiedades acústicas de la cámara apuntan hacia un pasado en el que el sonido, el lenguaje y la experiencia de la voz interior quizá se entendían de una manera muy distinta.
+Una invitación para investigar una antigua cámara en Malta traslada esa cuestión del laboratorio al terreno arqueológico. Las propiedades acústicas de la cámara, su historia y las experiencias de quienes entran en ella apuntan hacia una posible relación entre el sonido, el lenguaje y los orígenes de la conciencia humana que nadie está preparado para explicar.
 
-Pero el misterio no pertenece únicamente al pasado remoto. A medida que avanza la investigación, la voz asociada al difunto marido de Nur se vuelve imposible de ignorar y cada vez más difícil de interpretar.
+Nur contará con la ayuda de Helen Ansari, cuya propia experiencia aporta a la investigación una dimensión profundamente personal. Juntas tendrán que distinguir la observación de la interpretación cuando las pruebas empiecen a poner en duda algunas de nuestras ideas sobre la mente, la identidad y las voces que escuchamos.
 
-¿Es memoria, percepción, engaño o algo que pone en cuestión los fundamentos mismos de la identidad?
+Combinando neurociencia, arqueología y especulación filosófica, *Bicameral* es un thriller sobre los orígenes del yo humano y la posibilidad de que la experiencia de la conciencia tenga una historia que todavía no comprendemos.
 
-*Bicameral* es un thriller filosófico que explora interrogantes sobre el lenguaje, la conciencia, la historia antigua y la mente humana. Combina una intriga arqueológica con ideas especulativas y deja al lector ante una pregunta esencial: ¿dónde termina la explicación y comienza la incertidumbre?
+## Un misterio científico con consecuencias filosóficas
 
-## Un misterio en la frontera entre la mente y la historia
-
-Una novela para lectores interesados en la conciencia, la neurociencia, la arqueología, la filosofía y el suspense psicológico.
+Una novela para lectores interesados en la conciencia, el lenguaje interior, la neurociencia, la historia antigua y los enigmas arqueológicos. La obra parte de debates e investigaciones reales, pero desarrolla una investigación ficticia: no presenta sus descubrimientos narrativos como hechos científicos demostrados.
 
 ## Sobre el autor
 
-**Rikki J. Prince** escribe ficción y ensayo sobre ciencia, filosofía, conciencia y las estructuras mediante las que los seres humanos interpretan y organizan el mundo.
+**Rikki J. Prince** escribe ficción y ensayo sobre ciencia, filosofía, conciencia y las formas en que los seres humanos interpretan la realidad.
 
 ## Datos de publicación
 
 - **Idioma:** Español
 - **Autor:** Rikki J. Prince
-- **Compra:** [Añadir o verificar el enlace de la edición española]
+- **Compra:** [Añadir enlace]
 - **Formatos y datos de la edición:** [Por confirmar]
