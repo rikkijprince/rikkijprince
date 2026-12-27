@@ -30,5 +30,5 @@ For readers interested in consciousness, inner speech, neuroscience, ancient his
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Purchase:** [Add retailer link]
+- **Purchase:** [Amazon.com](https://www.amazon.com/dp/B0HHFB1291?tag=rjpamazon-21)
 - **Formats and edition details:** [Confirm]
