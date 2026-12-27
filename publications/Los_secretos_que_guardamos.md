@@ -29,5 +29,5 @@ Una historia para lectores interesados en los misterios humanos, las verdades oc
 
 - **Idioma:** Español
 - **Autor:** Rikki J. Prince
-- **Compra:** [Añadir enlace]
+- **Compra:** [Amazon.es](https://amazon.es/dp/B0HK13K4YD?tag=rjpamazon-21)
 - **Formatos y datos de la edición:** [Por confirmar]
