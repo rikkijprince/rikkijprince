@@ -2,32 +2,32 @@
 title: "The 14th Page"
 author: "Rikki J. Prince"
 language: "English"
-category: "Literary Mystery / Thriller"
+category: "Philosophical Mystery / Thriller"
 ---
 
 # The 14th Page
 
-**An ancient code. A hidden world. A truth that could change everything.**
+**A monk dies beside a fragment of parchment. The page number is wrong. The first ten pages are missing.**
 
-Some discoveries answer questions. Others make the questions more dangerous.
+At a scriptorium on the Greek island of Patmos, a monk is found dead beside a fragment of an ancient text. The surviving leaf appears to be page eleven — but its margins refer to a fourteenth page, and the writing beneath the visible text suggests that the fragment is part of something far more deliberate than a damaged manuscript.
 
-A mysterious manuscript, an unexplained death and a message concealed within the act of reading draw the central character into an investigation where the written page is more than a record of the past. What appears to be a fragment of an old text begins to behave like something that recognises its reader.
+Anwar Hadad is drawn into the investigation as fragments surface in different places and from different periods. Patmos, Cairo and Damascus become points in a trail that leads beyond ordinary textual scholarship. With each discovery, the manuscript seems less like an object to be deciphered and more like an instruction whose meaning depends on the person reading it.
 
-As the mystery deepens, the boundary between interpretation and participation becomes uncertain. The search for meaning becomes a test of perception, and the manuscript's secrets raise unsettling questions about knowledge, memory and the power of language.
+The danger is not simply that someone wants to control the text. The act of reading itself begins to have consequences, raising unsettling questions about breath, attention, the body and the limits of interpretation.
 
-*The 14th Page* is a literary mystery for readers who enjoy intellectual puzzles, hidden histories and stories in which the act of discovering the truth changes the person doing the discovering.
+*The 14th Page* is an intellectual thriller about hidden writing, lost knowledge and the possibility that the most important part of a text may be what is deliberately absent.
 
-## A mystery about reading — and being read
+## What if the page you are searching for is not a page at all?
 
-The novel explores the relationship between text and reader, the authority of interpretation, and the possibility that some knowledge cannot be approached without consequences.
+For readers who enjoy manuscript mysteries, archaeological and philosophical puzzles, ancient texts and stories in which the search for knowledge changes the seeker.
 
 ## About the author
 
-**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the structures through which human beings make sense of the world.
+**Rikki J. Prince** writes fiction and non-fiction exploring science, philosophy, consciousness and the ways human beings make sense of reality.
 
 ## Publication details
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Retailer:** [Add purchase link]
+- **Purchase:** [Add retailer link]
 - **Formats and edition details:** [Confirm]
