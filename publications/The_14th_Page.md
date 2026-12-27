@@ -29,5 +29,5 @@ For readers who enjoy manuscript mysteries, archaeological and philosophical puz
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Purchase:** [Add retailer link]
+- **Purchase:** [Amazon.es](https://www.amazon.es/dp/B0HJJY5J3F?tag=rjpamazon-21)
 - **Formats and edition details:** [Confirm]
