@@ -29,5 +29,5 @@ For readers who enjoy haunted-house atmosphere, conspiracies, hidden identities,
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Purchase:** [Add retailer link]
+- **Purchase:** [Amazon.com](https://amazon.com/dp/B0HK185QJZ?tag=rjpamazon-21)
 - **Formats and edition details:** [Confirm]
