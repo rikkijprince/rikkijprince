@@ -30,5 +30,5 @@ Una novela para lectores interesados en la conciencia, el lenguaje interior, la 
 
 - **Idioma:** Español
 - **Autor:** Rikki J. Prince
-- **Compra:** [Añadir enlace]
+- **Compra:** [Amazon.es](https://www.amazon.es/Bicameral-lenguaje-conciencia-orígenes-Spanish-ebook/dp/B0HHFBBKJL?tag=rjpamazon-21)
 - **Formatos y datos de la edición:** [Por confirmar]
