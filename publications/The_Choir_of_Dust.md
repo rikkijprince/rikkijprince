@@ -29,5 +29,5 @@ A novel for readers drawn to dystopian futures, emotional freedom, social contro
 
 - **Language:** English
 - **Author:** Rikki J. Prince
-- **Purchase:** [Add retailer link]
+- **Purchase:** No retailer link is currently listed on the publication catalogue.
 - **Formats and edition details:** [Confirm]
