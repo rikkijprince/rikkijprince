@@ -1,12 +1,12 @@
 ---
-title: "The Edge of Reality"
+title: "STARLIGHT AURORA: Surfing the Edge of Reality"
 subtitle: "Two Epic Voyages Bordering the Impossible"
 author: "Rikki J. Prince"
 language: "English"
 category: "Science Fiction"
 ---
 
-# The Edge of Reality
+# STARLIGHT AURORA: Surfing the Edge of Reality
 
 **Two epic voyages. Five black holes. A universe that refuses to fit inside our assumptions.**
 
