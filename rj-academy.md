@@ -1,14 +1,14 @@
 ---
 layout: default
 title: RJ Academy
-description: Communicative English classes, online and in person, for students in the province of Castellón.
+description: Communicative English classes, in person (for students in Castellón, Spain) or online from anywhere in the world.
 permalink: /rj-academy/
 lang: en
 ---
 
 # RJ Academy
 
-## English for communicating clearly in the real world
+## English for Communicating Clearly in the Real World
 
 RJ Academy offers **personal English fluency training** in online sessions for anyone with a stable Internet connection **anywhere in the World**.
 
