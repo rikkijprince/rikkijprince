@@ -24,25 +24,13 @@ La gramática y el vocabulario se trabajan cuando ayudan a mejorar esa comunicac
 
 Una parte importante del trabajo es la **pronunciación y la comprensión oral**.
 
-El inglés que se habla en el mundo presenta una gran variedad de acentos. En las clases prestamos especial atención tanto al **inglés británico como al americano**, para que el alumno pueda reconocer y utilizar las características fundamentales de ambos.
-
-Mis propios antecedentes lingüísticos son una de las razones por las que doy tanta importancia a esta cuestión: **mi madre es británica y mi padre estadounidense**. He crecido, por tanto, con las dos grandes tradiciones de pronunciación del inglés presentes en mi entorno familiar.
-
-Sin embargo, no considero necesario elegir entre ellas.
-
-## World English
-
-Mi preferencia personal es lo que llamo **World English**: un inglés claro, natural y flexible que pueda ser entendido fácilmente en cualquier parte del mundo.
-
-Esto significa aprender a hablar de forma que la pronunciación, el ritmo, el vocabulario y las expresiones faciliten la comunicación con personas de diferentes países, sin necesidad de intentar imitar perfectamente un único acento nacional.
-
-El objetivo es que el alumno pueda hablar con un británico, un estadounidense, un australiano, un canadiense, o cualquier otro angloparlante y ser comprendido con facilidad.
+El inglés que se habla en el mundo presenta una gran variedad de acentos. En las clases prestamos especial atención tanto al **inglés mundial (World English)**, un inglés fácil de entender en cualquier parte del mundo.
 
 ## ¿Cuánto tiempo?
 
 Para obtener buenos resultados, recomiendo **dos horas de clase a la semana**, idealmente distribuidas en una rutina regular.
 
-La continuidad es importante: aprender un idioma no consiste únicamente en acumular conocimientos, sino en desarrollar hábitos de comprensión y producción que se vuelven cada vez más automáticos mediante la práctica.
+Pero lo más importante es la continuidad. Aprender un idioma no consiste únicamente en acumular conocimientos, sino en desarrollar hábitos de comprensión y producción que se vuelven cada vez más automáticos mediante la práctica.
 
 Las clases pueden organizarse **online o de forma presencial**, según las necesidades y circunstancias del alumno.
 
@@ -52,7 +40,7 @@ Los precios dependen del tipo de clase y de la organización de las sesiones. **
 
 <div class="contact-box">
   <h2>Contacto</h2>
-  <p>Si quieres información sobre las clases, horarios o precios, puedes enviarme un mensaje directamente desde aquí.</p>
+  <p>Si quieres más información, envíame un mensaje directamente desde aquí.</p>
 
   <form id="rj-contact-form">
     <label for="contact-name">Nombre</label>
