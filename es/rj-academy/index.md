@@ -1,7 +1,7 @@
 ---
 layout: default
 title: RJ Academy
-description: Clases de inglés comunicativo, presenciales y online, para estudiantes de la provincia de Castellón.
+description: Clases de inglés comunicativo, presenciales (en Castellón, España) y online (en todo el mundo).
 permalink: /es/rj-academy/
 lang: es
 ---
@@ -10,7 +10,7 @@ lang: es
 
 ## Inglés para comunicarse con claridad en el mundo real
 
-RJ Academy ofrece clases de inglés **online y presenciales** para personas de la provincia de Castellón que quieren utilizar el inglés con mayor naturalidad, seguridad y precisión.
+RJ Academy ofrece clases de inglés **presenciales** para personas de la provincia de Castellón y **online** en cualquier parte del mundo, que quieren utilizar el inglés con mayor naturalidad, seguridad y precisión.
 
 El objetivo no es simplemente estudiar más gramática o aprender más vocabulario. El objetivo es **comunicarse**: comprender a otras personas, expresarse con claridad, reaccionar espontáneamente y desarrollar la confianza necesaria para utilizar el inglés fuera del aula.
 
@@ -36,7 +36,7 @@ Mi preferencia personal es lo que llamo **World English**: un inglés claro, nat
 
 Esto significa aprender a hablar de forma que la pronunciación, el ritmo, el vocabulario y las expresiones faciliten la comunicación con personas de diferentes países, sin necesidad de intentar imitar perfectamente un único acento nacional.
 
-El objetivo es que el alumno pueda hablar con un británico, un estadounidense, un alemán, un japonés, un mexicano o cualquier otro hablante internacional y ser comprendido con facilidad; y, al mismo tiempo, que pueda entender las diferentes formas de inglés que encontrará en la vida real.
+El objetivo es que el alumno pueda hablar con un británico, un estadounidense, un australiano, un canadiense, o cualquier otro angloparlante y ser comprendido con facilidad.
 
 ## ¿Cuánto tiempo?
 
