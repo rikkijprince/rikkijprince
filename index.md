@@ -26,7 +26,9 @@ Sam Altman: "We will be the first species ever to design our own descendants."
 
 Claude Shannon: "I visualize a time when we will be to robots what dogs are to humans."
 
-I include these quotes, not because they support my views, but because they represent the state of the technology of the times we are living."
+Zhu Songchun expressed his aim in the following words: “为机器立心” (Wèi jīqì lì xīn)
+
+I include these quotes, not because they support my views, but because the state of technology of the times we are living has been expressed mainly in English."
 
 ## Improving your English
 
