@@ -1,51 +1,59 @@
 ---
 layout: default
 title: "Rikki J Prince — Inicio"
-description: "Aprendizaje del inglés, literatura basada en la ciencia, reflexión y ciencia ficción."
+description: "Aprendizaje del inglés, literatura basada en la ciencia, pensamiento reflexivo y algo de ciencia ficción."
 permalink: /es/
 lang: es
 ---
 
 # Rikki J Prince
 
-*El inglés ya no es solo una competencia lingüística.  
-Es una herramienta cognitiva para desenvolverse en un mundo transformado por la tecnología.*
+*Enfocado en la comunicación, la tecnología y el futuro de la humanidad.*
 
 Las personas llegan aquí por diferentes motivos.  
-Algunas necesitan inglés para un trabajo profesional exigente. Otras están interesadas en las ideas, la escritura y la forma en que el lenguaje influye en nuestra comprensión.
+Algunas necesitan el inglés para un entorno profesional exigente.
+Otras tienen interés en leer las opiniones de pensadores independientes sobre el impacto de la tecnología en la humanidad.
 
-Este sitio reúne esos caminos.
+Este sitio reúne ambos mundos.
 
-## Explora el trabajo
+Elon Musk: «Espero que no seamos simplemente un cargador de arranque (*bootloader*) biológico para una superinteligencia digital. Por desgracia, eso es cada vez más probable».
+
+Richard Sutton: «Quizás no estemos construyendo herramientas, sino a nuestros sucesores. No considero que un dominio inteligente permanente sea el criterio de un futuro exitoso. Los sucesores digitales podrían continuar el gran proyecto del conocimiento».
+
+Hugo de Garis: «Los seres humanos no deberían interponerse en el camino de una forma superior de evolución. Estas máquinas son como dioses. El destino de la humanidad es crearlas».
+
+Sam Altman: «Seremos la primera especie en la historia que diseñe a sus propios descendientes».
+
+Claude Shannon: «Visualizo un momento en el que nosotros seremos para los robots lo que los perros son para los seres humanos». Incluyo estas citas, no porque respalden mis puntos de vista, sino porque representan el estado de la tecnología en la época que nos ha tocado vivir.
+
+## Mejora tu inglés
 
 ### RJ Academy
-Formación avanzada en inglés para profesionales que trabajan en tecnología, ingeniería, ventas y marketing, y campos impulsados por la inteligencia artificial.
+Mi academia se especializa en formación avanzada de inglés para profesionales que trabajan en los sectores de tecnología, ingeniería, ventas y marketing, logística, administración y áreas impulsadas por la inteligencia artificial (IA).
 
-[Explorar RJ Academy](/es/rj-academy/)
+[Explora RJ Academy](/rj-academy/)
 
 ---
 
 ### Hybrid English 5.0
-Un enfoque modular para dominar el inglés mediante la cognición, la narrativa y la aplicación en situaciones reales.
+Tras realizar mis propias investigaciones, desarrollé un sistema basado en IA para el aprendizaje del inglés —un enfoque modular centrado en el dominio del idioma a través de la cognición, la narrativa y la aplicación en el mundo real—, el cual acabé descartando en favor de un sistema híbrido, fundamentado principalmente en la interacción humana presencial.
 
-[Por qué abandoné el enfoque basado en IA](/es/hybrid-english/)
+[Por qué abandoné el enfoque basado exclusivamente en la IA](/hybrid-english/)
 
 ---
 
-### Publicaciones
-Ficción, escritura experimental y obras de reflexión que exploran el tiempo, la memoria y la percepción.
+## Explora mis escritos.
 
-[Explorar las publicaciones](/es/publications/)
+He escrito relatos cortos, novelas de base científica, thrillers, obras filosóficas y libros sobre el aprendizaje de idiomas. Te invito a consultarlos cuando quieras:
 
-## Propósito
+[Ver publicaciones](/publications/)
 
-El lenguaje nunca es solo una herramienta.  
-Da forma a nuestra manera de pensar, aprender e imaginar futuros posibles.
+## Declaración de principios
 
-Algunos visitantes vienen para perfeccionar su inglés para la vida profesional.  
-Otros vienen para leer, reflexionar o explorar ideas a través de la ficción.
-
-Este sitio existe porque esas búsquedas forman parte de un mismo conjunto.
+El lenguaje nunca es una mera herramienta, del mismo modo que la IA tampoco lo es.
+Ambos moldean nuestra forma de pensar, de aprender y de imaginar posibles futuros.
+Mi objetivo es que alcances un dominio sólido del inglés, de modo que puedas desempeñar mejor tus tareas,
+acceder a más oportunidades y enriquecer tu vida.
 
 ## ¿No sabes por dónde empezar?
 
