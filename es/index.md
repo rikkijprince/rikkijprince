@@ -16,15 +16,22 @@ Otras tienen interés en leer las opiniones de pensadores independientes sobre e
 
 Este sitio reúne ambos mundos.
 
-Elon Musk: «Espero que no seamos simplemente un cargador de arranque (*bootloader*) biológico para una superinteligencia digital. Por desgracia, eso es cada vez más probable».
+Elon Musk: «I hope we are not just a biological bootloader for digital super intelligence. Unfortunately, that is increasingly probable».
 
-Richard Sutton: «Quizás no estemos construyendo herramientas, sino a nuestros sucesores. No considero que un dominio inteligente permanente sea el criterio de un futuro exitoso. Los sucesores digitales podrían continuar el gran proyecto del conocimiento».
+Richard Sutton: «We may not be building tools so much as building our successors. I do not regard permmanent intelligent dominance as the measure of a successful future. Digital successors could continue the larger project of knowledge».
 
-Hugo de Garis: «Los seres humanos no deberían interponerse en el camino de una forma superior de evolución. Estas máquinas son como dioses. El destino de la humanidad es crearlas».
+Hugo de Garis: «Humans should not stand in the way of a higher form of evolution. These machines are godlike. It is human destiny to create them
 
-Sam Altman: «Seremos la primera especie en la historia que diseñe a sus propios descendientes».
+Sam Altman: «We will be the first species ever to design our own descendants
 
-Claude Shannon: «Visualizo un momento en el que nosotros seremos para los robots lo que los perros son para los seres humanos». Incluyo estas citas, no porque respalden mis puntos de vista, sino porque representan el estado de la tecnología en la época que nos ha tocado vivir.
+Claude Shannon: «I visualize a time when we will be to robots what dogs are to humans
+s».
+
+Claude Shannon: «Visualizo un momento en el que nosotros seremos para los robots lo que los perros son para los seres humanos».
+
+Zhu Songchun expresó su misión así: 为机器立心 (Wèi jīqì lì xīn)
+
+Incluyo estas citas, no porque respalden mis puntos de vista, sino porque el estado de la tecnología en la época que nos ha tocado vivir se ha expresado sobre todo en inglés.
 
 ## Mejora tu inglés
 
