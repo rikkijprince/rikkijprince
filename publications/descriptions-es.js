@@ -43,10 +43,10 @@
     "Berlin": "Sarah Mackay viaja a Berlín para una exploración intensiva de la relatividad general, combinando las matemáticas del espacio-tiempo y la gravedad con la historia de Einstein y la convulsa realidad de la Europa contemporánea.",
     "Oxford": "En Oxford, Sarah investiga si la geometría podría ser la clave para comprender la realidad, explorando el espacio-tiempo, la simetría, la teoría de los twistores y los agujeros negros.",
     "Princeton": "Sarah Mackay explora la posibilidad de que la información, y no la materia, constituya la base de la realidad, abordando cuestiones sobre mecánica cuántica, conciencia y la naturaleza del universo.",
-    "Nueva York": "Sarah deja atrás la física teórica para realizar un curso de nueve días de formación en investigación privada en Nueva York, donde aprende técnicas de vigilancia, métodos forenses y la lógica impredecible del comportamiento humano.",
-    "Ciudad de México": "Sarah estudia ciencias forenses en Ciudad de México mientras se convierte en el objetivo de una organización enigmática, lo que la obliga a combinar el razonamiento científico, la investigación y la supervivencia.",
+    "New York": "Sarah deja atrás la física teórica para realizar un curso de nueve días de formación en investigación privada en Nueva York, donde aprende técnicas de vigilancia, métodos forenses y la lógica impredecible del comportamiento humano.",
+    "Mexico City": "Sarah estudia ciencias forenses en Ciudad de México mientras se convierte en el objetivo de una organización enigmática, lo que la obliga a combinar el razonamiento científico, la investigación y la supervivencia.",
     "Cambridge": "Un seminario de nueve días sobre los fundamentos teóricos de los viajes en el tiempo lleva a Sarah a plantearse cuestiones sobre agujeros de gusano, curvas temporales cerradas, paradojas y la posibilidad de manipular el tiempo mismo.",
-    "Kioto": "En Kioto, Sarah investiga la naturaleza del tiempo a través de la mecánica cuántica, la dilatación temporal y el efecto cuántico de Zenón, al tiempo que se enfrenta a interrogantes complejos sobre la ciencia, las relaciones personales y el futuro.",
+    "Kyoto": "En Kioto, Sarah investiga la naturaleza del tiempo a través de la mecánica cuántica, la dilatación temporal y el efecto cuántico de Zenón, al tiempo que se enfrenta a interrogantes complejos sobre la ciencia, las relaciones personales y el futuro.",
 
   // ---------------- Sarah Mackay - Novels -------------------
 
@@ -114,19 +114,19 @@
 
     // Sarah Mackay Novels
     if (work.title === "Beijing") {
-      return "La primera novela de Sarah Mackay: una joven estudiante escocesa viaja a Pekín para realizar unas prácticas sobre IA en la Universidad de Tsinghua y se ve envuelta en tramas de vigilancia, un proyecto experimental de IA y el dilema ético entre predicción y control.";
+      return "La primera novela de Sarah Mackay. Una joven estudiante escocesa viaja a Pekín para unas prácticas de IA en la Universidad de Tsinghua y queda atrapada entre la vigilancia, un proyecto experimental de inteligencia artificial y la fina línea que separa predecir de controlar.";
     }
     if (work.title === "Vatican & Moony Conspiracies") {
-      return "Sarah Mackay investiga una conspiración que se extiende desde el Vaticano hasta la Luna, combinando conceptos científicos, intriga política y una carrera contrarreloj para descubrir la verdad.";
+      return "Sarah investiga una extraña alianza entre el Vaticano y la secta global de los Moonies, desentrañando una red de secretos donde la ciencia y la fe se cruzan de forma peligrosa.";
     }
     if (work.title === "Quantum Supremacy") {
-      return "Sarah Mackay se enfrenta a las implicaciones de la tecnología cuántica en un escenario donde chocan la ambición científica, el poder y las relaciones humanas.";
+      return "Atrapada en la lucha internacional por el ordenador cuántico más potente del mundo, Sarah debe superar en ingenio a sus rivales… y a su propio pasado.";
     }
     if (work.title === "Gaza & Sudan") {
-      return "Sarah Mackay se ve inmersa en las consecuencias humanas y políticas de los conflictos en Gaza y Sudán, donde la ciencia, el poder y la responsabilidad personal se vuelven inseparables.";
+      return "Enviada a Gaza para rescatar a figuras clave palestinas, Sarah queda abandonada a su suerte entre las ruinas y acaba en Sudán, perseguida por algo más que los fantasmas de su pasado.";
     }
     if (work.title === "The Frozen Lands") {
-      return "Sarah Mackay viaja a un paisaje helado cada vez más peligroso, donde convergen la investigación científica, la supervivencia y motivos ocultos.";
+      return "Aún recuperándose del trauma, Sarah se adentra en el aislamiento mortal del Ártico, donde un descubrimiento bajo el hielo eterno puede costarle la vida.";
     }
 
     // Philosophical Works
@@ -163,6 +163,6 @@
   };
 
   window.descriptionForEs = function (work, cat) {
-    return ES_DESCRIPTIONS[work.title] || CATEGORY_FALLBACKS_ES[cat.slug] || "Una obra del catálogo de Rikki J Prince.";
+    return descriptionFor(work, cat) || CATEGORY_FALLBACKS_ES[cat.slug] || "Una obra del catálogo de Rikki J Prince.";
   };
 })();
