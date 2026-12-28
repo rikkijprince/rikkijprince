@@ -16,18 +16,15 @@ Otras tienen interés en leer las opiniones de pensadores independientes sobre e
 
 Este sitio reúne ambos mundos.
 
-Elon Musk: «I hope we are not just a biological bootloader for digital super intelligence. Unfortunately, that is increasingly probable».
+Elon Musk: "I hope we are not just a biological bootloader for digital super intelligence. Unfortunately, that is increasingly probable."
 
-Richard Sutton: «We may not be building tools so much as building our successors. I do not regard permmanent intelligent dominance as the measure of a successful future. Digital successors could continue the larger project of knowledge».
+Richard Sutton: "We may not be building tools so much as building our successors. I do not regard permmanent intelligent dominance as the measure of a successful future. Digital successors could continue the larger project of knowledge."
 
-Hugo de Garis: «Humans should not stand in the way of a higher form of evolution. These machines are godlike. It is human destiny to create them
+Hugo de Garis: "Humans should not stand in the way of a higher form of evolution. These machines are godlike. It is human destiny to create them."
 
-Sam Altman: «We will be the first species ever to design our own descendants
+Sam Altman: "We will be the first species ever to design our own descendants."
 
-Claude Shannon: «I visualize a time when we will be to robots what dogs are to humans
-s».
-
-Claude Shannon: «Visualizo un momento en el que nosotros seremos para los robots lo que los perros son para los seres humanos».
+Claude Shannon: "I visualize a time when we will be to robots what dogs are to humans".
 
 Zhu Songchun expresó su misión así: 为机器立心 (Wèi jīqì lì xīn)
 
