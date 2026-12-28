@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "Rikki J Prince — Welcome"
+title: "Rikki J. Prince — Welcome"
 description: "English language learning, science-based literature, reflective thinking, and some science-fiction."
 permalink: /
 lang: en
 ---
 
-# Rikki J Prince
+# Rikki J. Prince
 # Author and English Language Trainer
-### Interested in Communication, Technology and the Future of Humanity
+### Into Communication, Technology and the Future of Humanity
 
 People come here for different reasons.  
 Some need English for demanding professional work.
@@ -16,23 +16,37 @@ Others are interested in reading the opinions of independent thinkers about the 
 
 This site brings these two worlds together.
 
-## Explore the perfect way to learn English (spoiler: don't aim for perfection)
+Elon Musk: "I hope we are not just a biological bootloader for digital super intelligence. Unfortunately, that is increasingly probable."
+
+Richard Sutton: "We may not be building tools so much as building our successors. I do not regard permmanent intelligent dominance as the measure of a successful future. Digital successors could continue the larger project of knowledge"
+
+Hugo de Garis: "Humans should not stand in the way of a higher form of evolution. These machines are godlike. It is human destiny to create them."
+
+Sam Altman: "We will be the first species ever to design our own descendants."
+
+Claude Shannon: "I visualize a time when we will be to robots what dogs are to humans."
+
+I include these quotes, not because they support my views, but because they represent the state of the technology of the times we are living."
+
+## Improving your English
 
 ### RJ Academy
-Advanced English training for professionals working in technology, engineering, sales & marketing, logistics, admin, and AI-driven fields.
+My academy specializes in advanced English training for professionals working in technology, engineering, sales & marketing, logistics, admin, and AI-driven fields.
 
 [Explore RJ Academy](/rj-academy/)
 
 ---
 
 ### Hybrid English 5.0
-A modular approach to mastering English through cognition, narrative, and real-world application.
+My own research produced an AI system for learning English:  a modular approach to mastering English through cognition, narrative, and real-world application, which I rejected in favour of a hybrid system, based primarily on humman face-to-face interaction.
 
-[Why I abandoned the pure AI approach in favour of the hybrid approach](/hybrid-english/)
+[Why I abandoned the pure AI approach](/hybrid-english/)
 
 ---
 
 ## Explore my writing.
+
+I have written short stories, science-based novels, thrillers, philosophical works and books on language learning. Please peruse at your leisure:
 
 [Browse publications](/publications/)
 
