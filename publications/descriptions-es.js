@@ -26,10 +26,10 @@
     "The Choir of Dust": "En un mundo donde las emociones han sido racionadas durante treinta años, la archivista Serina Dalvin descubre que la vasta colección de sentimientos reprimidos del Ministerio está empezando a despertar. Perseguidos por los arquitectos del sistema, Serina y su colega Simon Drell sacan a la luz un descubrimiento oculto que podría transformar a la humanidad y, en última instancia, dar origen a una nueva forma de conciencia.",
 
   // ------------------------ Thrillers -----------------------
-    "Bicameral: Una Novela sobre el lenguaje, la conciencia y los orígenes de la mente humana": "La Dra. Noor Kessler investiga una antigua cámara en Malta que reproduce un fenómeno que sus pacientes experimentan como una señal averiada en el cerebro, llevándola desde la arqueología neolítica y la neurociencia actual hasta un peligroso descubrimiento sobre la arquitectura de la mente humana y quienes quieren controlarla.",
+    "Bicameral: Una Novela sobre el lenguaje, la conciencia y los orígenes de la mente humana": "La Dra. Nur Deniz investiga una antigua cámara en Malta que reproduce un fenómeno que sus pacientes experimentan como una señal averiada en el cerebro, llevándola desde la arqueología neolítica y la neurociencia actual hasta un peligroso descubrimiento sobre la arquitectura de la mente humana y quienes quieren controlarla.",
     "Bicameral: A Novel of Language, Consciousness and the Origins of the Human Mind": "La edición inglesa de la novela.",
     "The 14th Page": "Un misterio psicológico construido en torno a un descubrimiento inquietante en la decimocuarta página de un libro, donde un objeto aparentemente común se convierte en el inicio de un misterio mucho mayor.",
-    "Los secretos que guardamos": "Un thriller sobre verdades ocultas, secretos personales y las consecuencias que surgen cuando aquello que la gente mantiene oculto ya no puede permanecer enterrado.",
+    "Los secretos que guardamos": "En una antigua mansión de Málaga, una trama de secretos e intereses ocultos plantea una pregunta inquietante: si fuera posible predecir quién cometerá un acto violento, ¿sería legítimo intervenir antes de que ocurriera?",
     "The Secrets We Keep": "La edición inglesa de la novela.",
 
   // ------------- Sarah Mackay - Nine Days Series ------------
