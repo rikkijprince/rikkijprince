@@ -44,25 +44,53 @@
         <img class="logo" src="/assets/images/hybrid-english-5-logo.png" alt="Hybrid English 5.0 — AI and Human Tutoring Combined">
         <span class="eyebrow">English learning, with a human touch</span>
         <h1 id="page-title">Hybrid English 5.0</h1>
-        <p>Interested in the Hybrid English 5.0 language learning program? Leave your details and we’ll get in touch with more information.</p>
-        <div class="chips" aria-label="Program features"><span>AI-supported practice</span><span>Human tutoring</span><span>Personal progress</span></div>
+        <p>Most people don’t fail at English for lack of grammar. They fail because they never get enough real practice — and because practising alone, with an app, is easy to abandon.</p>
+        <p>Hybrid English 5.0 combines the two things that actually work. <strong>AI conversation practice</strong> gives you unlimited, judgement-free speaking time, whenever it suits you: no scheduling, no embarrassment, as many repetitions as you need. A <strong>live human tutor</strong> gives you what AI cannot — motivation, correction that understands you, pronunciation coaching, and a real person who notices your progress and keeps you honest.</p>
+        <p>I developed this system after abandoning the purely AI approach: it lacked the human element, which is the main motivating factor in learning a language effectively. The goal is not to study more English. The goal is to <strong>communicate</strong> — to understand other people, express yourself clearly, react spontaneously, and use English with confidence in the real world, with speakers from anywhere.</p>
+        <p>Register your interest and I’ll send you information about how the hybrid system works, who it is for, and how to start exploring it. No obligation — just the details, so you can decide for yourself.</p>
+        <div class="chips" aria-label="Program features"><span>AI conversation practice</span><span>Live human tutoring</span><span>Real communication, not just grammar</span><span>Online, anywhere in the world</span></div>
       </section>
       <section class="card" aria-labelledby="form-title">
         <h2 id="form-title">Request information</h2>
-        <p>Register your interest and we’ll contact you about the program.</p>
-        <form action="mailto:221idiomas@gmail.com" method="post" enctype="text/plain">
+        <p>Register your interest and I’ll email you information about exploring the hybrid system of online classes combined with AI practice.</p>
+        <form id="hybrid-register-form">
           <label for="full-name">Full name</label>
           <input id="full-name" name="Full name" type="text" autocomplete="name" required>
           <label for="phone">Phone number</label>
           <input id="phone" name="Phone number" type="tel" autocomplete="tel" required>
           <label for="email">Email address</label>
           <input id="email" name="Email address" type="email" autocomplete="email" required>
-          <button type="submit">Send my details</button>
-          <p class="privacy">By submitting, you agree that your details may be used to contact you about Hybrid English 5.0. We won’t use them for unrelated messages.</p>
+          <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;line-height:1.5">
+            <input id="consent" type="checkbox" required style="width:auto;margin-top:4px">
+            <span>I give permission to <strong>Rikki J. Prince</strong> to send me information about Hybrid English 5.0 by email. I understand I can withdraw this permission at any time.</span>
+          </label>
+          <button type="submit">Register my interest</button>
+          <p class="privacy">Your details will only be used to send you information about Hybrid English 5.0. They won’t be shared or used for unrelated messages.</p>
         </form>
       </section>
     </main>
     <footer>Hybrid English 5.0 · AI &amp; Human Tutoring Combined</footer>
   </div>
+<script>
+(function () {
+  var form = document.getElementById('hybrid-register-form');
+  if (!form) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var name = document.getElementById('full-name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var recipient = ['rjpxpr', '@', 'gmail', '.', 'com'].join('');
+    var subject = encodeURIComponent('Hybrid English 5.0 — registration of interest');
+    var body = encodeURIComponent(
+      'Name: ' + name + '\n' +
+      'Phone: ' + phone + '\n' +
+      'Email: ' + email + '\n\n' +
+      'I give permission to Rikki J. Prince to send me information about Hybrid English 5.0 by email.'
+    );
+    window.location.href = 'mailto:' + recipient + '?subject=' + subject + '&body=' + body;
+  });
+})();
+</script>
 </body>
 </html>
