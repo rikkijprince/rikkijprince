@@ -36,7 +36,7 @@ Classes are taught using **ELF/EIL** for speaking: a clear, natural and flexible
 
 This will give you pronunciation, rhythm, vocabulary and expressions that facilitate communication with people from different countries, without needing to imitate a single national accent perfectly.
 
-The objective is for students to be able to speak with Engglish speakers from the UK, the USA, Canada, Australia, New Zaland, India, South Africa, Scandinavia, Eastern Europe, Arab countries, Asian countries... any international speaker who uses English as a means of communication and to understand the different forms of English they will encounter in real life.
+The objective is for students to be able to speak with English speakers from the UK, the USA, Canada, Australia, New Zealand, India, South Africa, Scandinavia, Eastern Europe, Arab countries, Asian countries... any international speaker who uses English as a means of communication and to understand the different forms of English they will encounter in real life.
 
 ## Modules for companies, professionals and ambitious students
 
