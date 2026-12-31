@@ -46,6 +46,7 @@
     "Copenhagen": "Sarah Mackay turns to quantum mechanics in Copenhagen, exploring the strange behaviour of matter and the implications it may hold for her developing understanding of reality.",
     "Bern": "In Bern, Sarah and a group of modern students explore special relativity in the city where Einstein developed his revolutionary ideas, connecting the mathematics of spacetime with the human story behind it.",
     "Berlin": "Sarah Mackay travels to Berlin for an intensive exploration of general relativity, combining the mathematics of spacetime and gravity with the history of Einstein and the upheaval of contemporary Europe.",
+    "Kyiv": "Sarah Mackay leaves her AI master's in Beijing to accompany her former CERN colleague Tomasz Nowak into war-torn Kyiv to rescue his family, where sheltering from falling shells turns her thoughts to relativity on the grandest scale.",
     "Oxford": "In Oxford, Sarah investigates whether geometry may hold the key to understanding reality, exploring spacetime, symmetry, twistor theory, and black holes.",
     "Princeton": "Sarah Mackay explores the possibility that information, rather than matter, lies at the foundation of reality, confronting questions about quantum mechanics, consciousness, and the nature of the universe.",
     "New York": "Sarah leaves theoretical physics behind for nine days of private-investigation training in New York, learning surveillance, forensic methods, and the unpredictable logic of human behaviour.",
